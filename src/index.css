@@ -1,0 +1,9 @@
+@import "antd/dist/reset.css";
+@import "tailwindcss";
+
+@theme {
+  --font-family: "Poppins", sans-serif;
+  --font-second-family: "Montserrat", sans-serif;
+  --font-third-family: "Red Hat Display", sans-serif;
+  --font-font3: "Clash Display", sans-serif;
+}
